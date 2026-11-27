@@ -27,7 +27,7 @@ export default function ContactSection() {
 
   const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText('rjtech@disroot.org');
+      await navigator.clipboard.writeText('rjtechfront@gmail.com');
       setCopiedEmail(true);
       setTimeout(() => setCopiedEmail(false), 2000);
     } catch {
@@ -73,7 +73,7 @@ export default function ContactSection() {
                     Copied!
                   </span>
                 ) : (
-                  'rjtech@disroot.org'
+                  'rjtechfront@gmail.com'
                 )}
               </button>
             </div>
@@ -118,7 +118,7 @@ export default function ContactSection() {
               Ready to start your next project?
             </p>
             <a
-              href="mailto:rjtech@disroot.org"
+              href="mailto:rjtechfront@gmail.com"
               className="inline-block px-8 py-4 bg-[var(--accent)] text-white rounded-full font-medium hover:bg-[var(--accent-hover)] transition-all duration-300 hover:scale-105 active:scale-95"
             >
               Send Message

@@ -11,7 +11,7 @@ I'm Richard A. Jiménez P., a web app developer passionate about creating beauti
 
 Feel free to reach out!
 
-- **Email:** [rjtech@disroot.org](mailto:rjtech@disroot.org)
+- **Email:** [rjtechfront@gmail.com](mailto:rjtechfront@gmail.com)
 - **GitHub:** [R1c4ar6](https://github.com/R1c4ar6)
 - **LinkedIn:** [Richard Jiménez](https://www.linkedin.com/in/richard-jiménez-9a57b41b4)
 
